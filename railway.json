@@ -1,0 +1,9 @@
+{
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "python Mbcsms.py",
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
